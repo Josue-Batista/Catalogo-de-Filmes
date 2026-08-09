@@ -5,9 +5,13 @@
 }
 
 .navbar{
-    background-color: #0D0E12;
+    background: linear-gradient(180deg,#0D0E12 0%, rgba(9,10,12, 0.85 )100%);
     color: #E0E0E0;
     padding: 20px 10px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1;  
 
 }
 
@@ -65,3 +69,49 @@ a{
         
     }
 }
+.banner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    padding: 0 50px;
+    align-items: center;
+    position: relative;
+    box-sizing: border-box;
+    margin-top: 77px;
+    /* background-color: #0D0E12;    */
+
+}
+
+.cartaz{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top ;
+    z-index: -1;
+}
+
+.titulo_principal{
+    position: relative;
+    color: #E0E0E0;
+    z-index: 2;
+    max-width: 500px;
+    right: 240px;
+    font-size: 65px;
+}
+
+.descricao{
+     position: relative;
+    color: #E0E0E0;
+    z-index: 2;
+    max-width: 500px;
+    right: 240px;
+    font-size: 18px;
+}
+
+
