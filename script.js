@@ -6,9 +6,10 @@ async function buscarDados() {
     const url = `https://api.themoviedb.org/3/movie/popular?api_key=${token}&language=pt-BR&page=1`;
     const response = await fetch (url);
     const data = await response.json ();
-
     
-    // sorteo da indicação do filme do dia
+    console.log(data);
+    
+    // sorteo da indicação do filme do dia + corrossel de ate 4 
     const filmesSorteados = [];
 
     while (filmesSorteados.length < 5) {
@@ -18,16 +19,19 @@ async function buscarDados() {
         if (!filmesSorteados.includes(filmeDados)){
             filmesSorteados.push (filmeDados);
         }
-        console.log(filmeDados);
     }
+
+    // Integração no HTML 
 
     filmesSorteados.forEach(filme => {
 
         const sugestaoTopo = document.getElementById ("sugestao_topo");
-        sugestaoTopo.innerHTML = `<div class="banner">
-            <img src="https://image.tmdb.org/t/p/original${filme.backdrop_path} " alt="Cartaz do Filme" class="cartaz">
-            <h1 class="titulo_principal">${filme.title}</h1>
-            <p class="descricao">${filme.overview}</p>
+        sugestaoTopo.innerHTML += `<div class="banner">
+            <img src="https://image.tmdb.org/t/p/original${filme.backdrop_path}" alt="Cartaz do Filme" class = "cartaz">
+            <div class = "instrucao">
+            <h1>${filme.title} </h1>
+            <h4>Lancamento</h4>
+            </div>
          </div>`;
         
     });
