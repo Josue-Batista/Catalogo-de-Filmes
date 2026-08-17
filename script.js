@@ -7,7 +7,7 @@ async function buscarDados() {
     const response = await fetch (url);
     const data = await response.json ();
     
-    console.log(data);
+    // console.log(data);
     
     // sorteo da indicação do filme do dia + corrossel de ate 4 
     const filmesSorteados = [];
@@ -36,6 +36,15 @@ async function buscarDados() {
         
     });
 
+    // Lista de recomendação com map()
+ 
+    const listaRecomendacao = data.results.map (movie => `<div class="card">
+    <img src="https://image.tmdb.org/t/p/original${movie.poster_path}" alt="Cartaz do Filme" class = "card_cartaz">
+    <div class = "instrucao">
+    </div>
+</div>`).join ('');  
 
+document.getElementById ("recomendacao"). innerHTML = listaRecomendacao;
+// console.log (listaRecomendacao)  
 }
  buscarDados()
