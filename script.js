@@ -30,7 +30,6 @@ async function buscarDados() {
             <img src="https://image.tmdb.org/t/p/original${filme.backdrop_path}" alt="Cartaz do Filme" class = "cartaz">
             <div class = "instrucao">
             <h1>${filme.title} </h1>
-            <h4>Lancamento</h4>
             </div>
          </div>`;
         
@@ -40,8 +39,6 @@ async function buscarDados() {
  
     const listaRecomendacao = data.results.map (movie => `<div class="card">
     <img src="https://image.tmdb.org/t/p/original${movie.poster_path}" alt="Cartaz do Filme" class = "card_cartaz">
-    <div class = "instrucao">
-    </div>
 </div>`).join ('');  
 
 document.getElementById ("recomendacao"). innerHTML = listaRecomendacao;
