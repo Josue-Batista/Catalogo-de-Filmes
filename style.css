@@ -77,6 +77,10 @@ a{
     }
 }
 
+.recomendacao_banner{
+    display: none;
+}
+
 #sugestao_topo{
     display: flex;
     flex-wrap: nowrap;
@@ -95,7 +99,7 @@ a{
     width: 90%;
     max-width: 970px;
     flex-shrink: 0;
-    aspect-ratio: 2/1   ;
+    aspect-ratio: 12/5   ;
     position: relative;
     margin: 90px auto 0;
     overflow: hidden;
