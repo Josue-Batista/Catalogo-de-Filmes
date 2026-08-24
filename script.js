@@ -1,6 +1,5 @@
 // console.log ("Olá, Mundo!");
 // estarei buscando os dados da api
-const token = "a31b15085f8b0101bbbbe168508824cc"
 
 async function buscarDados() {
     const url = `https://api.themoviedb.org/3/movie/popular?api_key=${token}&language=pt-BR&page=1`;
